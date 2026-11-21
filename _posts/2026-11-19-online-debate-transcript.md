@@ -16,7 +16,7 @@ I didn't know there's a list of the worst languages. I've studied many languages
 ### A
 When the language itself leads to these types of semantical difficulties in communicating like it is right now.
 
-This is itself an exhibit on how poor of a language it is. You cannot avoid being verbose or avoid being perceived as condescending if you want to communicate effectively. There is an oversimplification for language that is preferred in our culture, think of idiocracy and how it tackled language effecting culture(vice verse) as an example.
+This is itself an exhibit on how poor of a language it is. You cannot avoid being verbose or avoid being perceived as condescending if you want to communicate effectively. There is an oversimplification for language that is preferred in our culture, think of idiocracy and how it tackled language effecting culture (vice verse) as an example.
 
 ### B
 English does indeed sound terrible. Well then, which languages do you think are best for communication? In what ways do you think English's semantics are particularly bad? How does this demonstrate the stupidity of English’s evolution?
@@ -51,7 +51,7 @@ Furthermore, forgive me for needing to read your words multiple times to fully u
 It could be said that your criticism of English applies to all languages; it is simply that different cultures and communities interpret these texts differently. In short, this remains a cultural phenomenon. From start to finish, you have merely been criticising the anti-intellectual tendencies of English internet culture, yet you have mistakenly directed this criticism towards the English language itself.
 
 ---
-> At the same time, there were others who replied to A's first comment.
+> Before B started debating with A, there were others who replied to A's first comment.
 
 ## C
 ### C
