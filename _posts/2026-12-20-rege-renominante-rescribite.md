@@ -42,7 +42,7 @@ Le laborator e le mercator parla.
 - **Mer.**: Que?! Le Rege te diceva?! Como es stupide!
 - **Lab.**: Non si dice! Es le Rege!
 - **Mer.**: Ma es tro ridicule! Forsan era solmente pro rider?
-- **Lab.**: Non sape... Totevia tal nove verbos es jam plus que centos!
+- **Lab.**: Non sape... Totevia tal nove parolas es jam plus que centos!
 - **Mer.**: Attende... Le Rege veni!
 
 Le rege veni. Felicemente, ille les non audiva.
