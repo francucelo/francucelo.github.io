@@ -20,8 +20,8 @@ Hodie, le rege ambula in le via. Ille vide un laborator, e saluta.
 - **Reg.**: Ben... Me responde, mi amico. Non es *martello* non multo belle?
 - **Lab.**: Que?
 - **Reg.**: Io te da un nove parola! Non *martello*, ma dice *battente*. Non es melior?
-- **Lab.**: O... certo, mi domino!
-- **Reg.**: Ben. Dice al alteres iste nove vocabulo que totes dicera!
+- **Lab.**: O... Certo, mi domino!
+- **Reg.**: Ben. Dice al alteres iste nove vocabulo, que totes dicera!
 - **Lab.**: Ben... Mi domino. Adeo!
 - **Reg.**: Adeo! Mi amico!
 
