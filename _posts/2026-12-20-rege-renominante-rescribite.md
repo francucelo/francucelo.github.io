@@ -66,6 +66,6 @@ Le rege parti. Le laborator e le mercator parla.
 ## Parte III
 Post multe annos, le rege moriva.
 
-Jam le rege es morte, un rege nove veni. Ille non ama le *Nove Vocabulos* del rege previe, e sape que ni le gente los ama. Dunque, ille dice a totes que on pote dicer le *Vetere Vocabulos*, e desere *le Nove Dictionario*.
+Jam le rege es morte, un rege nove veni. Ille non ama le *Nove Vocabulos* del rege previe, e sape que ni le gente los ama. Dunque, ille dice a totes que on pote dicer le *Vetere Vocabulos*, e abandona *le Nove Dictionario*.
 
 Totes deveni felice, e jam non usa le *Nove Vocabulos*. Al fin, on nomina le rege previe *le Rege Renominante*, e totes parla le *Vetere Vocabulos*.
